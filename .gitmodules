@@ -1,0 +1,12 @@
+[submodule "rust-data-utils"]
+	path = rust-data-utils
+	url = https://github.com/JorgeCosta87/rust-data-utils.git
+[submodule "rng-game"]
+	path = rng-game
+	url = https://github.com/JorgeCosta87/RNG-Game.git
+[submodule "flash-grep"]
+	path = flash-grep
+	url = https://github.com/JorgeCosta87/flash-grep.git
+[submodule "mini-chain-poh"]
+	path = mini-chain-poh
+	url = https://github.com/JorgeCosta87/mini-chain-PoH.git
